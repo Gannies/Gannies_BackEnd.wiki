@@ -18,5 +18,9 @@ ex. EUserStatus, EOrderType
 ex. user-profile.ts, order-details.js
 
 
+**entity 파일명** : kebab-case (단어 사이에 하이픈)와 .entity 추가 <br>
+ex. users.entity.ts, orders.entity.js
+
+
 **모듈, 파일명** : 복수명사 <br>
 ex. users, orders
