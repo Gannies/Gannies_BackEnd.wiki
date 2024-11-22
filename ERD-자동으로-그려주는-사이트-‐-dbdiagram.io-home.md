@@ -4,6 +4,8 @@
 
 ![image](https://github.com/user-attachments/assets/b32cd766-ba86-4401-b74f-d6a304bb61b8)
 
+***
+
 # dbdiagram 사이트
 
 #### https://dbdiagram.io/home
@@ -12,9 +14,8 @@
 
 ![image](https://github.com/user-attachments/assets/2420f559-0900-41c4-b93b-8c05636a48ef)
 
-<description>
+<details>
 <summary>SQL 텍스트로 변환</summary>
-
 
 ```
 Table users {
@@ -207,4 +208,4 @@ Ref: scraps.postId > posts.postId
 Ref: suspended_users.userId > users.userId
 ```
 
-</description>
+</details>
